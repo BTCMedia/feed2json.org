@@ -9,7 +9,7 @@
     "start": "node server.js"
   },
   "dependencies": {
-    "express": "^4.15.3",
+    "express": "^4.22.1",
     "feed2json": "github:BTCMedia/feed2json",
     "feedparser": "^2.2.0",
     "morgan": "^1.8.1",
